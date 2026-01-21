@@ -1,0 +1,85 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  gap: 1rem;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.toastButton {
+  background-color: #fff;
+  height: 2rem;
+  width: 6rem;
+  color: #242424;
+  font-size: large;
+  cursor: pointer;
+}
+
+.toastContainer {
+  top: 1rem;
+  right: 2rem;
+  position: absolute;
+}
+
+.toast_Popup {
+  width: 15rem;
+  height: 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 8px;
+  margin: 0.5rem;
+  animation: slide 1s linear;
+  border: none;
+  font-size: large;
+
+  span {
+    cursor: pointer;
+  }
+}
+
+.toast_success {
+  background-color: #62d54e;
+}
+
+.toast_warning {
+  background-color: #edb23d;
+}
+
+.toast_error {
+  background-color: #de3a3a;
+}
+
+@keyframes slide {
+  0% {
+    transform: translatex(100%);
+  }
+
+  100% {
+    transform: translateY(0%);
+  }
+}
